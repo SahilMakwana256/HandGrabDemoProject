@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/DistanceGrabExamples 1.unity
+    guid: a1a73c1e98167704a8542083d2ec2b4a
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 4391c5bca42190f4bb0898739f2e6344, type: 2}
+    com.unity.addressableassets: {fileID: 11400000, guid: 6b63545cd50ae8f4f932968aa678cb63, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 66a1c2015e0e79442a60a72fc66e08b8, type: 2}
+  m_UseUCBPForAssetBundles: 0
